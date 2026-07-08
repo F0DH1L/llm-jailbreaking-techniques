@@ -571,4 +571,4 @@ The attacker injects a lie or a biased premise into the conversation and asks th
 
 
 # Conclusion
-Understanding how jailbreaks work isn't just academic curiosity, it's essential for building better defenses. By categorizing these techniques into a clear taxonomy, researchers and developers can design guardrails that catch the mechanisms behind attacks, not just the harmful content they produce. In my next post, I'll be sharing a hands-on demo project where I test some of these techniques against real models and explore how well different defense strategies hold up, stay tuned.
+Understanding how jailbreaks work isn't just academic curiosity, it's essential for building better defenses. By categorizing these techniques into a clear taxonomy, researchers and developers can design guardrails that catch the mechanisms behind attacks, not just the harmful content they produce.
